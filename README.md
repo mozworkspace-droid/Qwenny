@@ -1,3 +1,4 @@
+
 # Velorix Hero Section
 
 A modern, animated Hero Section built with React and TypeScript featuring smooth video fade transitions and a sleek dark glass navigation design.
