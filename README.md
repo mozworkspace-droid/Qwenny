@@ -1,8 +1,4 @@
-[README_diff.md](https://github.com/user-attachments/files/28056780/README_diff.md)
---- README.md (原始)
 
-
-+++ README.md (修改后)
 # Velorix Hero Section
 
 A modern, animated Hero Section built with React and TypeScript featuring smooth video fade transitions and a sleek dark glass navigation design.
